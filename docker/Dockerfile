@@ -1,4 +1,4 @@
-FROM debian:trixie-slim AS base
+FROM debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747 AS base
 
 LABEL maintainer="Z-Shell Community"
 LABEL email="team@zshell.dev"
